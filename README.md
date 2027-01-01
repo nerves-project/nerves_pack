@@ -61,7 +61,7 @@ devices on a LAN. `nerves_pack` pulls in
 and the default Nerves new project generator adds a default configuration that
 lets you connect to your Nerves device via the names, `nerves.local` or
 `nerves-wxyz.local` where `wxyz` are part of the device's unique identifier.
-Device identifers are device-specific and can be found by typing `hostname` at
+Device identifiers are device-specific and can be found by typing `hostname` at
 the IEx prompt.
 
 If you are converting a project to use `nerves_pack`, here's a starter
